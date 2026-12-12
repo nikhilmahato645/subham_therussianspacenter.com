@@ -18,9 +18,9 @@ const p = (file: string, alt: string, w: number, h: number): HomePhoto => ({
 
 /* Hero slider — 4:3, 1000 × 750 */
 export const HERO = {
-  russian: p("hero-russian-spa-aerocity.webp", "Woman relaxing during a Russian back massage at The Russian Spa Center, New Delhi", 600, 450),
-  body: p("hero-body-massage-aerocity.webp", "Therapist giving a relaxing shoulder and body massage at a spa in Aerocity", 600, 450),
-  relax: p("hero-relaxing-spa-delhi.webp", "Smiling guest enjoying a full body oil massage at a luxury spa in Delhi", 600, 450),
+  russian: p("hero-russian-spa-aerocity.webp", "Woman relaxing during a Russian back massage at a Russian spa in Mahipalpur, New Delhi", 600, 450),
+  body: p("hero-body-massage-aerocity.webp", "Therapist giving a relaxing body massage in Mahipalpur", 600, 450),
+  relax: p("hero-relaxing-spa-delhi.webp", "Smiling guest enjoying a full body oil massage at a Russian spa in Aerocity", 600, 450),
 };
 
 /* Dark banner carousel — 4:3, 900 × 675 */

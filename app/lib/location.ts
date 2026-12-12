@@ -100,13 +100,6 @@ export const AREA_INDEX: AreaLink[] = [
     image: "luxury-spa-suite-aerocity",
   },
   {
-    path: "/spa-in-mahipalpur/",
-    label: "Spa in Mahipalpur",
-    meta: "3–5 min across NH-48",
-    teaser: "Body massage and Russian spa for Mahipalpur's hotels, guest houses and airport crews.",
-    image: "back-massage-mahipalpur",
-  },
-  {
     path: "/spa-in-dwarka/",
     label: "Spa in Dwarka",
     meta: "2 metro stops · 15–20 min",

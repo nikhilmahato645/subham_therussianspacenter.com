@@ -348,6 +348,10 @@
 }
 
 .bUi {
+  /* Light card on the dark home theme: pin dark text colours locally. */
+  --ink: #192839;
+  --body: #40566d;
+  --line-soft: #e3e8f0;
   position: absolute;
   left: 14%;
   bottom: 30px;
@@ -1364,5 +1368,100 @@
 
   .thList {
     gap: 28px;
+  }
+}
+
+/* ---------- Hotel outlets ---------- */
+
+.hotels {
+  padding: clamp(48px, 7vw, 88px) 0;
+}
+
+.hotelGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: clamp(24px, 4vw, 40px);
+}
+
+.hotelCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--surface, #fff);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hotelCard:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sh-lg);
+}
+
+.hotelBody {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 22px 22px 20px;
+}
+
+.hotelBody h3 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.hotelArea {
+  margin: 4px 0 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--hl, var(--blue));
+}
+
+.hotelBody p:not(.hotelArea) {
+  margin: 0 0 18px;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.hotelBody :global(.btn) {
+  margin-top: auto;
+  gap: 6px;
+}
+
+.hotelImg {
+  min-height: 200px;
+  background: var(--bg-tint);
+}
+
+.hotelImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .hotelGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .hotelCard {
+    grid-template-columns: 1fr;
+  }
+
+  .hotelImg {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .hotelBody {
+    padding: 16px 16px 18px;
   }
 }

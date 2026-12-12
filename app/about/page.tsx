@@ -79,7 +79,7 @@ export default function AboutPage() {
               <p>
                 For everyone wishing to relax, The Russian Spa Center provides a tranquil space in the centre of New Delhi&apos;s
                 hospitality district. Whether you are staying at one of the Aerocity hotels or live nearby in{" "}
-                <Link href="/spa-in-mahipalpur/">Mahipalpur</Link>, <Link href="/spa-in-dwarka/">Dwarka</Link> or{" "}
+                <Link href="/">Mahipalpur</Link>, <Link href="/spa-in-dwarka/">Dwarka</Link> or{" "}
                 <Link href="/spa-in-gurgaon/">Gurgaon</Link>, our door is open — at any hour.
               </p>
               <p>

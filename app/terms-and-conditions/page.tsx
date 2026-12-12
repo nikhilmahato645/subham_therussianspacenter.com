@@ -86,8 +86,8 @@ export default function TermsPage() {
 
           <h2>7. Intellectual property</h2>
           <p>
-            All content on this website — text, images, logos, graphics and design — is owned by or licensed to Spa In
-            Aerocity. You may not copy, reproduce or distribute it without our prior written consent.
+            All content on this website — text, images, logos, graphics and design — is owned by or licensed to The Russian Spa
+            Center. You may not copy, reproduce or distribute it without our prior written consent.
           </p>
 
           <h2>8. Limitation of liability</h2>

@@ -63,7 +63,7 @@ export const AEROCITY: LocationContent = {
     paras: [
       "Aerocity is Delhi's front door. Within a few hundred metres of our spa are some of the city's busiest five-star hotels, the Worldmark office towers and the Airport Express metro — and almost everyone passing through is tired in the same way: stiff from a long flight, wired from a late meeting, or simply too far from home to switch off.",
       "That is who The Russian Spa Center was built for. We offer professionally managed spa treatments designed around relaxation, comfort, hygiene and personal care. You get a private room, a therapist who asks about pressure and problem areas before starting, fresh linen opened in front of you and a shower afterwards. No waiting lounge full of strangers, and no rush at the end.",
-      "We are also the Aerocity spa for people who are not travelling at all. Many regulars drive in from [Mahipalpur](/spa-in-mahipalpur/), [Dwarka](/spa-in-dwarka/) and [South Delhi](/spa-in-delhi/) because Aerocity is easy to reach, easy to park in, and calmer than the city centre after dark.",
+      "We are also the Aerocity spa for people who are not travelling at all. Many regulars drive in from [Mahipalpur](/), [Dwarka](/spa-in-dwarka/) and [South Delhi](/spa-in-delhi/) because Aerocity is easy to reach, easy to park in, and calmer than the city centre after dark.",
     ],
   },
 
@@ -163,7 +163,7 @@ export const AEROCITY: LocationContent = {
     paras: [
       "Guests often ask what makes a Russian spa different. At its core is Russian massage — a structured technique of stroking, kneading, friction, percussion and vibration developed in Russian sports and clinical practice. It is firmer and more energising than Swedish massage, and particularly good at restoring circulation in legs and backs that have been sitting for hours.",
       "At our Russian spa in Aerocity, Russian and Indian therapists each work in the technique they know best. Warm up with steam before a Russian massage and the muscles release faster, so the work goes deeper with less pressure. Ask about therapist and steam availability when you book.",
-      "Comparing Russian spas across the airport belt? See our page on the [Russian spa in Mahipalpur](/spa-in-mahipalpur/) for what to look for — and what to walk away from.",
+      "Comparing Russian spas across the airport belt? See our guide to the [Russian spa in Mahipalpur](/) on the home page.",
     ],
     image: "body-massage-for-men",
     imageAlt: "Russian massage on the back at a Russian spa in Aerocity",

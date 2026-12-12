@@ -71,10 +71,10 @@ export const STEPS = [
 
 export const GUIDE = [
   {
-    heading: "Why Aerocity is Delhi's spa district",
+    heading: "Spa in Mahipalpur and Aerocity: Delhi's spa district",
     paras: [
       "Aerocity sits between IGI Airport and NH-48, so it serves two very different guests: travellers coming off long flights and Delhi residents who want a quieter, more upmarket spa than the city centre offers. Hotel spas here close by 9 or 10 PM. [The Russian Spa Center](/spa-in-aerocity/) stays open around the clock, which is why most of our bookings happen after dinner and long after midnight.",
-      "We are a short ride from [Mahipalpur](/spa-in-mahipalpur/), two metro stops from [Dwarka](/spa-in-dwarka/) on the Airport Express Line, and about twenty minutes from [Gurgaon](/spa-in-gurgaon/) up NH-48 — central enough that guests from across [Delhi](/spa-in-delhi/) make the trip.",
+      "For a spa in Mahipalpur, we are just across NH-48 — guests from Mahipalpur's hotels and guest houses come in for a body massage or Russian massage at any hour. We are also two metro stops from [Dwarka](/spa-in-dwarka/) on the Airport Express Line, and about twenty minutes from [Gurgaon](/spa-in-gurgaon/) up NH-48 — central enough that guests from across [Delhi](/spa-in-delhi/) make the trip.",
     ],
   },
   {
@@ -99,15 +99,23 @@ export const GUIDE = [
 
 export const HOME_FAQS: Faq[] = [
   {
-    q: "Which is the best spa in Aerocity, Delhi?",
-    a: "The Russian Spa Center is a day spa at Block-Asset No. 6, Aerocity, New Delhi, open 24 hours with private rooms and certified Russian and Indian therapists. Guests choose it for full body massage, Russian massage and couple spa within minutes of the Aerocity hotels and IGI Airport.",
+    q: "Which is the best Russian spa in Mahipalpur?",
+    a: "The Russian Spa Center serves Mahipalpur and Aerocity with Russian massage, full body massage and couple spa, delivered by certified Russian and Indian therapists in private rooms. It is open 24 hours, minutes from the Mahipalpur hotels and IGI Airport.",
+  },
+  {
+    q: "Where can I get the best body massage in Mahipalpur?",
+    a: "At The Russian Spa Center you can book a full body, Swedish, deep tissue, Thai or aromatherapy massage in a private room, any time of day or night. Guests staying in Mahipalpur can also book a [hotel or home visit](/#hotel-home-spa).",
+  },
+  {
+    q: "Is there a Russian spa in Aerocity?",
+    a: "Yes. The Russian Spa Center offers Russian massage and Russian spa treatments for guests at the Aerocity hotels and Worldmark offices, open 24 hours. See our [spa in Aerocity](/spa-in-aerocity/) page.",
   },
   {
     q: "Is The Russian Spa Center open 24 hours?",
     a: "Yes. We are open 24 hours a day, 7 days a week, including Sundays and public holidays. There is no night surcharge — a 2 AM session costs the same as one at 2 PM.",
   },
   {
-    q: "What is the price of a body massage in Aerocity?",
+    q: "What is the price of a body massage in Mahipalpur and Aerocity?",
     a: `${PRICE_SUMMARY} See the full [price list](/#pricing) or WhatsApp us for the current rate card.`,
   },
   {
@@ -223,10 +231,10 @@ export const TAB_PANELS: TabPanel[] = [
   {
     id: "body-massage",
     tab: "Body Massage",
-    title: "Body massage in Aerocity",
+    title: "Body massage in Mahipalpur & Aerocity",
     intro: "From a gentle Swedish to a firm deep tissue — every body massage happens in a private room, at exactly the pressure you ask for.",
     links: [
-      { label: "Body massage in Mahipalpur", href: "/spa-in-mahipalpur/" },
+      { label: "in Aerocity", href: "/spa-in-aerocity/" },
       { label: "in Dwarka", href: "/spa-in-dwarka/" },
       { label: "in Delhi", href: "/spa-in-delhi/" },
       { label: "in Gurgaon", href: "/spa-in-gurgaon/" },
@@ -243,10 +251,10 @@ export const TAB_PANELS: TabPanel[] = [
   {
     id: "russian-spa",
     tab: "Russian Spa",
-    title: "Russian spa in Aerocity",
+    title: "Russian spa in Mahipalpur & Aerocity",
     intro: "The classical Russian school of massage, plus heat and polish — the treatments that brought most of our regulars through the door.",
     links: [
-      { label: "Russian spa in Mahipalpur", href: "/spa-in-mahipalpur/" },
+      { label: "Russian spa in Aerocity", href: "/spa-in-aerocity/" },
       { label: "in Delhi", href: "/spa-in-delhi/" },
       { label: "in Gurgaon", href: "/spa-in-gurgaon/" },
     ],

@@ -3,26 +3,29 @@ import { HOME_FAQS } from "./home/data";
 import { PRICE_LIST, SERVICES, CORE_SERVICES } from "./lib/services";
 import { BUSINESS_ID, SITE_URL, WEBSITE_LD, faqLd, jsonLd, pageMetadata, webPageLd } from "./lib/site";
 
-const TITLE = "The Russian Spa Center | Best Russian Spa & Body Massage in Delhi 24x7";
+// Target searches: russian spa in mahipalpur · spa in mahipalpur · best russian spa in mahipalpur ·
+// russian spa in aerocity · body massage in mahipalpur · best body massage in mahipalpur
+const TITLE = "Best Russian Spa in Mahipalpur | Body Massage & Spa in Aerocity";
 const DESCRIPTION =
-  "The Russian Spa Center, New Delhi — Russian spa, full body massage, couple spa and hotel & home spa near IGI Airport. Private rooms, certified therapists. Open 24x7.";
+  "Best Russian spa in Mahipalpur & Aerocity: full body massage, Russian massage and couple spa in private rooms near IGI Airport. Certified therapists, open 24x7.";
 
 export const metadata = pageMetadata({
   title: TITLE,
   description: DESCRIPTION,
   path: "/",
-  ogTitle: "The Russian Spa Center — Russian Spa & Body Massage near Delhi Airport",
+  ogTitle: "The Russian Spa Center — Best Russian Spa & Body Massage in Mahipalpur",
   ogDescription:
-    "Private day spa in Aerocity, New Delhi. Full body, Russian, Swedish, Thai, deep tissue and couple massage. Open 24 hours, 10 minutes from IGI Airport.",
+    "Russian spa and body massage in Mahipalpur and Aerocity, near IGI Airport. Private rooms, certified therapists, open 24 hours.",
   keywords: [
-    "spa in aerocity",
+    "russian spa in mahipalpur",
+    "spa in mahipalpur",
+    "best russian spa in mahipalpur",
     "russian spa in aerocity",
-    "best spa in aerocity",
-    "spa in aerocity delhi",
+    "body massage in mahipalpur",
+    "best body massage in mahipalpur",
+    "spa in aerocity",
     "body massage in aerocity",
-    "luxury spa in aerocity",
     "spa near delhi airport",
-    "russian spa in delhi",
   ],
 });
 

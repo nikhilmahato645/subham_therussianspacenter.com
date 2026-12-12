@@ -163,7 +163,7 @@ export const DELHI: LocationContent = {
     paras: [
       "Search for a Russian spa in Delhi and you will find hundreds of listings. A genuine one is defined by its technique, not its marketing. Russian massage is a classical school developed in sports and clinical practice: stroking, kneading, friction, percussion and vibration in a deliberate sequence. Its aim is circulation, muscle tone and recovery, and it is often paired with steam from the banya tradition.",
       "At The Russian Spa Center, Russian and Indian therapists each work in the technique they are trained in, and the treatment you book is exactly the treatment you receive, at the published price. That is what to expect from any professional Russian spa in Delhi — and why our guests come back.",
-      "For the Aerocity and Mahipalpur side of the story, see [Spa in Aerocity](/spa-in-aerocity/) and [Spa in Mahipalpur](/spa-in-mahipalpur/).",
+      "For the Aerocity and Mahipalpur side of the story, see [Spa in Aerocity](/spa-in-aerocity/) and [Spa in Mahipalpur](/).",
     ],
     image: "deep-tissue-massage-aerocity",
     imageAlt: "Classical Russian massage technique at a Russian spa in Delhi",

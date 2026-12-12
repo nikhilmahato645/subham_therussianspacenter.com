@@ -20,6 +20,7 @@ import Chooser from "./Chooser";
 import HeroCarousel from "./HeroCarousel";
 import JumpSelect from "./JumpSelect";
 import Therapists from "./Therapists";
+import { HOTELS } from "./hotels";
 import { GALLERY } from "./media";
 import {
   BANNERS,
@@ -62,11 +63,11 @@ export default function Home() {
           button
           options={locationOptions}
           label="Choose a spa location"
-          placeholder="Spa in Aerocity – Browse location"
+          placeholder="Spa in Mahipalpur – Browse location"
           className="rise"
         />
         <h1 className={`${s.heroTitle} rise`}>
-          <span>Best Russian Spa in Aerocity</span> &amp; Luxury Body Massage
+          <span>Best Russian Spa in Mahipalpur</span> &amp; Body Massage in Aerocity
         </h1>
         <HeroCarousel photos={HERO_PHOTOS} />
         <p className={`${s.heroTags} rise rise-2`}>
@@ -74,8 +75,8 @@ export default function Home() {
           &nbsp;<i>|</i> <span>Hotel &amp; Home Spa</span>
         </p>
         <p className={`${s.heroLead} rise rise-3`}>
-          A private day spa ten minutes from IGI Airport — certified Russian &amp; Indian therapists, private rooms and
-          fresh linen for every guest, any hour of the day or night.
+          Looking for a spa in Mahipalpur? Get a full body massage or Russian massage from certified Russian &amp;
+          Indian therapists — private rooms, fresh linen, minutes from Aerocity and IGI Airport, any hour of the day or night.
         </p>
         <ul className={`${s.heroTrust} rise rise-3`}>
           <li>
@@ -119,6 +120,41 @@ export default function Home() {
       {/* ================= THERAPISTS ================= */}
       <Therapists />
 
+      {/* ================= HOTEL OUTLETS ================= */}
+      <section className={s.hotels} aria-labelledby="hotels-title">
+        <div className="container">
+          <div className="shead shead--center">
+            <p className="eyebrow">Luxury treatment with 5-star outlets</p>
+            <h2 id="hotels-title" className="shead__title">
+              Our <span className="hl">hotel outlets</span>
+            </h2>
+          </div>
+          <ul className={s.hotelGrid}>
+            {HOTELS.map((h) => (
+              <li key={h.name} className={s.hotelCard}>
+                <div className={s.hotelBody}>
+                  <h3>{h.name}</h3>
+                  <p className={s.hotelArea}>{h.area}</p>
+                  <p>{h.text}</p>
+                  <a
+                    className="btn btn--white btn--sm"
+                    href={waLink(`Hi The Russian Spa Center, I'd like to book a Russian spa session at ${h.name}.`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Book now at ${h.name}`}
+                  >
+                    Book now <ArrowRight size={15} aria-hidden="true" />
+                  </a>
+                </div>
+                <div className={s.hotelImg}>
+                  <img src={h.image} alt={h.alt} width={900} height={600} loading="lazy" decoding="async" />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* ================= DARK BANNER CAROUSEL ================= */}
       <section className={s.bannerSection} aria-label="Highlights">
         <div className="container">
@@ -130,11 +166,11 @@ export default function Home() {
       <section id="services" className={s.services}>
         <div className="container">
           <h2 className={s.statement}>
-            The all-in-one <span>spa near Delhi Airport</span> you&apos;ve been looking for
+            The all-in-one <span>spa in Mahipalpur</span> &amp; Aerocity you&apos;ve been looking for
           </h2>
           <p className={s.statementLead}>
-            Massage &amp; spa treatments in Aerocity — every one in a private room, with a certified therapist and exactly
-            the pressure you ask for. Most massages run 60, 90 or 120 minutes.
+            Body massage in Mahipalpur and Russian spa in Aerocity — every treatment in a private room, with a certified
+            therapist and exactly the pressure you ask for. Most massages run 60, 90 or 120 minutes.
           </p>
         </div>
 
@@ -356,7 +392,7 @@ export default function Home() {
       <section className="section section--soft">
         <div className={`container ${s.about}`}>
           <div>
-            <SectionHead align="left" eyebrow="About us" title="Your luxury wellness stop in Aerocity" />
+            <SectionHead align="left" eyebrow="About us" title="A calm, private spa minutes from the airport" />
             <div className="prose">
               <p>
                 The Russian Spa Center gives travellers and Delhi residents a calm, private place to switch off — whether you
@@ -366,8 +402,8 @@ export default function Home() {
               <p>
                 Our menu runs from relaxing full body and Swedish massage to deep tissue, Thai, aromatherapy, hot stone
                 and couple sessions, delivered by Russian and Indian therapists who each specialise in their own
-                technique. If you have been searching for a trusted Russian spa or massage spa near Aerocity, this is
-                where our regulars come.
+                technique. If you have been looking for a trusted Russian spa in Mahipalpur or Aerocity, this is where our
+                regulars come.
               </p>
             </div>
             <Link href="/about/" className="btn btn--outline">
@@ -407,7 +443,7 @@ export default function Home() {
       <section className="section section--soft">
         <div className={`container ${s.guide}`}>
           <div>
-            <SectionHead align="left" eyebrow="Spa guide" title="Spa in Aerocity, Delhi: what to know before you book" />
+            <SectionHead align="left" eyebrow="Spa guide" title="Russian spa in Mahipalpur & Aerocity: what to know before you book" />
           </div>
           <div className={`${s.guideGrid} rich`}>
             {GUIDE.map((g, i) => (

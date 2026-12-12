@@ -174,7 +174,7 @@ export const LOCAL_BUSINESS_LD = {
   "@type": "DaySpa",
   "@id": BUSINESS_ID,
   name: BUSINESS_NAME,
-  alternateName: ["therussianspacenter", "Spa In Aerocity", "Russian Spa in Aerocity"],
+  alternateName: ["therussianspacenter"],
   description:
     "The Russian Spa Center is a day spa near IGI Airport, New Delhi offering full body massage, Russian massage, Swedish, deep tissue, Thai, aromatherapy, hot stone and couple massage, with hotel and home spa service. Open 24 hours.",
   url: `${SITE_URL}/`,

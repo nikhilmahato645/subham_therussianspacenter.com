@@ -108,7 +108,7 @@ function defaultFaqs(t: TherapistJson, sessions: Session[]): Faq[] {
     },
     {
       q: `Can I book ${t.name} for a hotel or home visit?`,
-      a: `Yes. ${t.name} is available at our [spa in Aerocity](/spa-in-aerocity/) and for hotel and home visits in Aerocity, [Mahipalpur](/spa-in-mahipalpur/), [Dwarka](/spa-in-dwarka/), [Delhi](/spa-in-delhi/) and [Gurgaon](/spa-in-gurgaon/). Message us on WhatsApp to check availability.`,
+      a: `Yes. ${t.name} is available at our [spa in Aerocity](/spa-in-aerocity/) and for hotel and home visits in Aerocity, [Mahipalpur](/), [Dwarka](/spa-in-dwarka/), [Delhi](/spa-in-delhi/) and [Gurgaon](/spa-in-gurgaon/). Message us on WhatsApp to check availability.`,
     },
     {
       q: `How do I book a session with ${t.name}?`,
