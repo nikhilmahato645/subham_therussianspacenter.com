@@ -1,0 +1,75 @@
+/* =============================================================================
+   Design tokens — modelled on razorpay.com: TASA Orbiter display type over
+   Inter body text, white canvases with soft grey bands, one confident blue,
+   a green accent for highlighted words, small-radius rectangular buttons and
+   large rounded panels. Change the brand here, not in rules.
+   ============================================================================= */
+
+:root {
+  /* Surfaces */
+  --navy-950: #080d29;
+  --navy-900: #0c1336;
+  --navy-800: #131c47;
+  --bg: #ffffff;
+  --bg-soft: #f5f7fa;
+  --bg-tint: #f1f5fe;
+  --bg-annc: #dbe7fd;
+
+  /* Text */
+  --ink: #192839;
+  --body: #40566d;
+  --muted: #586d84; /* 5:1 on white */
+  --on-dark: #ffffff;
+  --on-dark-muted: #b4c3dd;
+
+  /* Brand */
+  --blue: #305eff;
+  --blue-600: #2950da;
+  --blue-700: #1f3fb3;
+  --blue-300: #75a3ff;
+  --blue-100: #e3eaff;
+  --blue-50: #f0f4ff;
+  /* Blue gradients — every blue fill and highlighted word uses these */
+  --grad-blue: linear-gradient(135deg, #1f3fb3 0%, #305eff 50%, #4aa8ff 100%);
+  --grad-blue-hover: linear-gradient(135deg, #1a3599 0%, #2950da 50%, #3b8fe6 100%);
+  --grad-blue-text: linear-gradient(90deg, #1f3fb3 0%, #305eff 45%, #4aa8ff 100%);
+  --green: #129e5f;
+  --green-line: #3fcf8e;
+  --green-100: #dcfce7;
+  --gold: #e9b949;
+  --amber: #f5a524;
+  --whatsapp: #0f7a3e; /* dark enough for white text (5.4:1) */
+
+  /* Lines */
+  --line: #dfe3e9;
+  --line-soft: #ebeff4;
+  --line-dark: rgba(255, 255, 255, 0.12);
+
+  /* Type */
+  --font-display: var(--font-tasa), system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Shape — razorpay keeps buttons nearly square and panels generously rounded */
+  --r-btn: 1px;
+  --r-sm: 1px;
+  --r: 1px;
+  --r-lg: 1px;
+  --r-xl: 1px;
+  --r-pill: 1px;
+
+  /* Depth — shadows are tinted blue, never grey-black */
+  --sh-sm: 0 1px 2px rgba(16, 33, 82, 0.06), 0 1px 3px rgba(16, 33, 82, 0.06);
+  --sh-md: 0 8px 24px -8px rgba(16, 33, 82, 0.16);
+  --sh-lg: 0 24px 60px -20px rgba(16, 33, 82, 0.28);
+  --sh-panel: 0 -10px 40px -18px rgba(16, 33, 82, 0.22), 0 18px 40px -24px rgba(16, 33, 82, 0.2);
+  --sh-blue: 0 10px 24px -12px rgba(48, 94, 255, 0.6);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(12px, 4vw, 32px);
+  --section: clamp(64px, 9vw, 112px);
+  --header-h: 72px;
+}

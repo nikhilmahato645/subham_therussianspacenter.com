@@ -1,0 +1,108 @@
+# =============================================================================
+# therussianspacenter.com — Apache / LiteSpeed configuration for the static export.
+# Upload the contents of `out/` (including this file) to the web root.
+# =============================================================================
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# --- Optional: force HTTPS and the bare domain. Uncomment once SSL is live.
+# --- Leave commented if Cloudflare "Flexible" SSL is in use (it would loop).
+# RewriteCond %{HTTPS} off [OR]
+# RewriteCond %{HTTP_HOST} ^www\. [NC]
+# RewriteRule ^(.*)$ https://therussianspacenter.com/$1 [R=301,L]
+
+# --- Next.js prefetch files: the browser asks for
+# /spa-in-aerocity/__next.spa-in-aerocity.__PAGE__.txt but the export writes
+# /spa-in-aerocity/__next.spa-in-aerocity/__PAGE__.txt. Serve the real file.
+RewriteRule ^([a-z0-9-]+)/(__next\.[a-z0-9-]+)\.(__PAGE__\.txt)$ /$1/$2/$3 [L]
+
+# -----------------------------------------------------------------------------
+# 301 redirects: retired WordPress URLs -> closest new page.
+# Kept permanently so links and rankings earned by the old pages pass on.
+# -----------------------------------------------------------------------------
+
+# Old WordPress sitemaps (Search Console may still have these submitted)
+RewriteRule ^(sitemap_index|page-sitemap|post-sitemap|category-sitemap|dsm-attachment-category-sitemap)\.xml$ /sitemap.xml [R=301,L]
+
+# Core pages that moved to clean URLs
+RewriteRule ^about-us/?$ /about/ [R=301,L]
+RewriteRule ^contact-us/?$ /contact/ [R=301,L]
+RewriteRule ^russian-spa-in-mahipalpur-2/?$ /about/ [R=301,L]
+RewriteRule ^spa-in-aerocity-delhi/?$ /about/ [R=301,L]
+RewriteRule ^russian-spa-in-mahipalpur-3/?$ /contact/ [R=301,L]
+RewriteRule ^russian-spa-in-mahipalpur/?$ /spa-in-mahipalpur/ [R=301,L]
+RewriteRule ^best-russian-spa-aerocity/?$ /spa-in-aerocity/ [R=301,L]
+RewriteRule ^outlets-spa-in-aerocity-delh-mahipalpur/?$ /spa-in-aerocity/ [R=301,L]
+RewriteRule ^outlets/?$ /spa-in-aerocity/ [R=301,L]
+RewriteRule ^russian-spa-in-delhi-spa-in-aerocity-delhi/?$ /spa-in-delhi/ [R=301,L]
+RewriteRule ^russian-spa-in-gurgaon-spa-in-aerocity/?$ /spa-in-gurgaon/ [R=301,L]
+RewriteRule ^spa-in-gurugram/?$ /spa-in-gurgaon/ [R=301,L]
+RewriteRule ^(pricings-spa-in-aerocity|pricings|pricing)/?$ /#pricing [NE,R=301,L]
+RewriteRule ^(luxury-spa-in-aerocity-delhi-spa-in-aerocity-delhi|services)/?$ /#services [NE,R=301,L]
+RewriteRule ^spa-in-aerocity-best-luxury-spa-in-aerocity/?$ / [R=301,L]
+
+# /spa-in-aerocity/ was the blog index on the old site; its pagination goes home
+RewriteRule ^spa-in-aerocity/page/[0-9]+/?$ /spa-in-aerocity/ [R=301,L]
+
+# Blog posts -> the page that now covers the same question
+RewriteRule ^full-body-massage-in-delhi/?$ /spa-in-delhi/ [R=301,L]
+RewriteRule ^body-massage-price-in-delhi-spa-aerocity/?$ /spa-in-delhi/ [R=301,L]
+RewriteRule ^spa-vs-massage-difference-spa-in-aerocity/?$ /spa-in-delhi/ [R=301,L]
+RewriteRule ^russian-spa-massage-in-delhi-experience-ultimate-relaxation/?$ /spa-in-delhi/ [R=301,L]
+RewriteRule ^first-time-at-a-spa-spa-in-aerocity/?$ /spa-in-aerocity/ [R=301,L]
+RewriteRule ^which-massage-is-best-for-you-at-a-spa-in-aerocity/?$ / [R=301,L]
+
+# Old neighbourhood pages. West Delhi -> Dwarka; every other area -> Delhi.
+RewriteRule ^russian-spa-in-(janakpuri|vikaspuri|uttam-nagar|dwarka[a-z0-9-]*|palam|najafgarh)/?$ /spa-in-dwarka/ [R=301,L]
+RewriteRule ^russian-spa-in-(gurugram|gurgaon)[a-z0-9-]*/?$ /spa-in-gurgaon/ [R=301,L]
+RewriteRule ^russian-spa-in-aerocity[a-z0-9-]*/?$ /spa-in-aerocity/ [R=301,L]
+RewriteRule ^russian-spa-in-[a-z0-9-]+/?$ /spa-in-delhi/ [R=301,L]
+
+# WordPress archives and feeds
+RewriteRule ^(category|tag|author)/.*$ / [R=301,L]
+RewriteRule ^(wp-admin|wp-login\.php|xmlrpc\.php|wp-json)(/.*)?$ - [G,L]
+RewriteRule ^(.*/)?feed/?$ / [R=301,L]
+</IfModule>
+
+# -----------------------------------------------------------------------------
+# Performance: compression and caching
+# -----------------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml application/manifest+json
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Next.js build assets are content-hashed, so they can be cached forever.
+  <If "%{REQUEST_URI} =~ m#^/_next/static/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+AddType application/manifest+json .webmanifest
+AddType text/plain .txt

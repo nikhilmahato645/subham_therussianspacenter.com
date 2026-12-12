@@ -1,0 +1,670 @@
+[
+  {
+    "name": "name1",
+    "age": 26,
+    "experienceYears": 6,
+    "role": "Russian Massage Therapist",
+    "image": "/therapist/image1.webp",
+    "ratePerHour": 3500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4900
+      },
+      {
+        "minutes": 120,
+        "price": 6300
+      }
+    ],
+    "expertise": [
+      "Russian Massage",
+      "Full Body Massage",
+      "Deep Tissue Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "shortDescription": "name1 is a certified Russian Massage Therapist with 6+ years of experience in Russian Massage and Full Body Massage.",
+    "description": [
+      "name1 has been practising professional spa therapy for 6 years and specialises in Russian Massage, Full Body Massage and Deep Tissue Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name1 for Russian Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name1 is ₹3,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name1's availability."
+    ]
+  },
+  {
+    "name": "name2",
+    "age": 29,
+    "experienceYears": 7,
+    "role": "Swedish Massage Therapist",
+    "image": "/therapist/image2.webp",
+    "ratePerHour": 4500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 6300
+      },
+      {
+        "minutes": 120,
+        "price": 8100
+      }
+    ],
+    "expertise": [
+      "Swedish Massage",
+      "Aromatherapy Massage",
+      "Head & Shoulder Massage"
+    ],
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "shortDescription": "name2 is a certified Swedish Massage Therapist with 7+ years of experience in Swedish Massage and Aromatherapy Massage.",
+    "description": [
+      "name2 has been practising professional spa therapy for 7 years and specialises in Swedish Massage, Aromatherapy Massage and Head & Shoulder Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name2 for Swedish Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name2 is ₹4,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name2's availability."
+    ]
+  },
+  {
+    "name": "name3",
+    "age": 32,
+    "experienceYears": 5,
+    "role": "Deep Tissue Massage Therapist",
+    "image": "/therapist/image3.webp",
+    "ratePerHour": 3000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4200
+      },
+      {
+        "minutes": 120,
+        "price": 5400
+      }
+    ],
+    "expertise": [
+      "Deep Tissue Massage",
+      "Sports Massage",
+      "Hot Stone Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "shortDescription": "name3 is a certified Deep Tissue Massage Therapist with 5+ years of experience in Deep Tissue Massage and Sports Massage.",
+    "description": [
+      "name3 has been practising professional spa therapy for 5 years and specialises in Deep Tissue Massage, Sports Massage and Hot Stone Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name3 for Deep Tissue Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name3 is ₹3,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name3's availability."
+    ]
+  },
+  {
+    "name": "name4",
+    "age": 24,
+    "experienceYears": 3,
+    "role": "Thai Massage Therapist",
+    "image": "/therapist/image4.webp",
+    "ratePerHour": 4000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 5600
+      },
+      {
+        "minutes": 120,
+        "price": 7200
+      }
+    ],
+    "expertise": [
+      "Thai Massage",
+      "Stretching Therapy",
+      "Full Body Massage"
+    ],
+    "languages": [
+      "English",
+      "Thai"
+    ],
+    "shortDescription": "name4 is a certified Thai Massage Therapist with 3+ years of experience in Thai Massage and Stretching Therapy.",
+    "description": [
+      "name4 has been practising professional spa therapy for 3 years and specialises in Thai Massage, Stretching Therapy and Full Body Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name4 for Thai Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name4 is ₹4,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name4's availability."
+    ]
+  },
+  {
+    "name": "name5",
+    "age": 27,
+    "experienceYears": 7,
+    "role": "Aromatherapy Specialist",
+    "image": "/therapist/image5.webp",
+    "ratePerHour": 2500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 3500
+      },
+      {
+        "minutes": 120,
+        "price": 4500
+      }
+    ],
+    "expertise": [
+      "Aromatherapy Massage",
+      "Swedish Massage",
+      "Body Scrub"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Bengali"
+    ],
+    "shortDescription": "name5 is a certified Aromatherapy Specialist with 7+ years of experience in Aromatherapy Massage and Swedish Massage.",
+    "description": [
+      "name5 has been practising professional spa therapy for 7 years and specialises in Aromatherapy Massage, Swedish Massage and Body Scrub. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name5 for Aromatherapy Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name5 is ₹2,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name5's availability."
+    ]
+  },
+  {
+    "name": "name6",
+    "age": 30,
+    "experienceYears": 8,
+    "role": "Hot Stone Therapist",
+    "image": "/therapist/image6.webp",
+    "ratePerHour": 3500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4900
+      },
+      {
+        "minutes": 120,
+        "price": 6300
+      }
+    ],
+    "expertise": [
+      "Hot Stone Massage",
+      "Russian Massage",
+      "Aromatherapy Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "shortDescription": "name6 is a certified Hot Stone Therapist with 8+ years of experience in Hot Stone Massage and Russian Massage.",
+    "description": [
+      "name6 has been practising professional spa therapy for 8 years and specialises in Hot Stone Massage, Russian Massage and Aromatherapy Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name6 for Hot Stone Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name6 is ₹3,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name6's availability."
+    ]
+  },
+  {
+    "name": "name7",
+    "age": 33,
+    "experienceYears": 6,
+    "role": "Balinese Massage Therapist",
+    "image": "/therapist/image7.webp",
+    "ratePerHour": 4500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 6300
+      },
+      {
+        "minutes": 120,
+        "price": 8100
+      }
+    ],
+    "expertise": [
+      "Balinese Massage",
+      "Full Body Massage",
+      "Couple Massage"
+    ],
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "shortDescription": "name7 is a certified Balinese Massage Therapist with 6+ years of experience in Balinese Massage and Full Body Massage.",
+    "description": [
+      "name7 has been practising professional spa therapy for 6 years and specialises in Balinese Massage, Full Body Massage and Couple Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name7 for Balinese Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name7 is ₹4,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name7's availability."
+    ]
+  },
+  {
+    "name": "name8",
+    "age": 25,
+    "experienceYears": 4,
+    "role": "Couple Massage Specialist",
+    "image": "/therapist/image8.webp",
+    "ratePerHour": 3000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4200
+      },
+      {
+        "minutes": 120,
+        "price": 5400
+      }
+    ],
+    "expertise": [
+      "Couple Massage",
+      "Swedish Massage",
+      "Aromatherapy Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "shortDescription": "name8 is a certified Couple Massage Specialist with 4+ years of experience in Couple Massage and Swedish Massage.",
+    "description": [
+      "name8 has been practising professional spa therapy for 4 years and specialises in Couple Massage, Swedish Massage and Aromatherapy Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name8 for Couple Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name8 is ₹3,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name8's availability."
+    ]
+  },
+  {
+    "name": "name9",
+    "age": 28,
+    "experienceYears": 2,
+    "role": "Body Scrub & Spa Therapist",
+    "image": "/therapist/image9.webp",
+    "ratePerHour": 4000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 5600
+      },
+      {
+        "minutes": 120,
+        "price": 7200
+      }
+    ],
+    "expertise": [
+      "Body Scrub",
+      "Steam Therapy",
+      "Full Body Massage"
+    ],
+    "languages": [
+      "English",
+      "Thai"
+    ],
+    "shortDescription": "name9 is a certified Body Scrub & Spa Therapist with 2+ years of experience in Body Scrub and Steam Therapy.",
+    "description": [
+      "name9 has been practising professional spa therapy for 2 years and specialises in Body Scrub, Steam Therapy and Full Body Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name9 for Body Scrub after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name9 is ₹4,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name9's availability."
+    ]
+  },
+  {
+    "name": "name10",
+    "age": 31,
+    "experienceYears": 9,
+    "role": "Head & Shoulder Massage Expert",
+    "image": "/therapist/image10.webp",
+    "ratePerHour": 2500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 3500
+      },
+      {
+        "minutes": 120,
+        "price": 4500
+      }
+    ],
+    "expertise": [
+      "Head & Shoulder Massage",
+      "Deep Tissue Massage",
+      "Thai Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Bengali"
+    ],
+    "shortDescription": "name10 is a certified Head & Shoulder Massage Expert with 9+ years of experience in Head & Shoulder Massage and Deep Tissue Massage.",
+    "description": [
+      "name10 has been practising professional spa therapy for 9 years and specialises in Head & Shoulder Massage, Deep Tissue Massage and Thai Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name10 for Head & Shoulder Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name10 is ₹2,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name10's availability."
+    ]
+  },
+  {
+    "name": "name11",
+    "age": 23,
+    "experienceYears": 3,
+    "role": "Russian Massage Therapist",
+    "image": "/therapist/image11.webp",
+    "ratePerHour": 3500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4900
+      },
+      {
+        "minutes": 120,
+        "price": 6300
+      }
+    ],
+    "expertise": [
+      "Russian Massage",
+      "Full Body Massage",
+      "Deep Tissue Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "shortDescription": "name11 is a certified Russian Massage Therapist with 3+ years of experience in Russian Massage and Full Body Massage.",
+    "description": [
+      "name11 has been practising professional spa therapy for 3 years and specialises in Russian Massage, Full Body Massage and Deep Tissue Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name11 for Russian Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name11 is ₹3,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name11's availability."
+    ]
+  },
+  {
+    "name": "name12",
+    "age": 26,
+    "experienceYears": 5,
+    "role": "Swedish Massage Therapist",
+    "image": "/therapist/image12.webp",
+    "ratePerHour": 4500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 6300
+      },
+      {
+        "minutes": 120,
+        "price": 8100
+      }
+    ],
+    "expertise": [
+      "Swedish Massage",
+      "Aromatherapy Massage",
+      "Head & Shoulder Massage"
+    ],
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "shortDescription": "name12 is a certified Swedish Massage Therapist with 5+ years of experience in Swedish Massage and Aromatherapy Massage.",
+    "description": [
+      "name12 has been practising professional spa therapy for 5 years and specialises in Swedish Massage, Aromatherapy Massage and Head & Shoulder Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name12 for Swedish Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name12 is ₹4,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name12's availability."
+    ]
+  },
+  {
+    "name": "name13",
+    "age": 29,
+    "experienceYears": 3,
+    "role": "Deep Tissue Massage Therapist",
+    "image": "/therapist/image13.webp",
+    "ratePerHour": 3000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4200
+      },
+      {
+        "minutes": 120,
+        "price": 5400
+      }
+    ],
+    "expertise": [
+      "Deep Tissue Massage",
+      "Sports Massage",
+      "Hot Stone Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "shortDescription": "name13 is a certified Deep Tissue Massage Therapist with 3+ years of experience in Deep Tissue Massage and Sports Massage.",
+    "description": [
+      "name13 has been practising professional spa therapy for 3 years and specialises in Deep Tissue Massage, Sports Massage and Hot Stone Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name13 for Deep Tissue Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name13 is ₹3,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name13's availability."
+    ]
+  },
+  {
+    "name": "name14",
+    "age": 32,
+    "experienceYears": 10,
+    "role": "Thai Massage Therapist",
+    "image": "/therapist/image14.webp",
+    "ratePerHour": 4000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 5600
+      },
+      {
+        "minutes": 120,
+        "price": 7200
+      }
+    ],
+    "expertise": [
+      "Thai Massage",
+      "Stretching Therapy",
+      "Full Body Massage"
+    ],
+    "languages": [
+      "English",
+      "Thai"
+    ],
+    "shortDescription": "name14 is a certified Thai Massage Therapist with 10+ years of experience in Thai Massage and Stretching Therapy.",
+    "description": [
+      "name14 has been practising professional spa therapy for 10 years and specialises in Thai Massage, Stretching Therapy and Full Body Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name14 for Thai Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name14 is ₹4,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name14's availability."
+    ]
+  },
+  {
+    "name": "name15",
+    "age": 24,
+    "experienceYears": 4,
+    "role": "Aromatherapy Specialist",
+    "image": "/therapist/image15.webp",
+    "ratePerHour": 2500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 3500
+      },
+      {
+        "minutes": 120,
+        "price": 4500
+      }
+    ],
+    "expertise": [
+      "Aromatherapy Massage",
+      "Swedish Massage",
+      "Body Scrub"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Bengali"
+    ],
+    "shortDescription": "name15 is a certified Aromatherapy Specialist with 4+ years of experience in Aromatherapy Massage and Swedish Massage.",
+    "description": [
+      "name15 has been practising professional spa therapy for 4 years and specialises in Aromatherapy Massage, Swedish Massage and Body Scrub. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name15 for Aromatherapy Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name15 is ₹2,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name15's availability."
+    ]
+  },
+  {
+    "name": "name16",
+    "age": 27,
+    "experienceYears": 6,
+    "role": "Hot Stone Therapist",
+    "image": "/therapist/image16.webp",
+    "ratePerHour": 3500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4900
+      },
+      {
+        "minutes": 120,
+        "price": 6300
+      }
+    ],
+    "expertise": [
+      "Hot Stone Massage",
+      "Russian Massage",
+      "Aromatherapy Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "shortDescription": "name16 is a certified Hot Stone Therapist with 6+ years of experience in Hot Stone Massage and Russian Massage.",
+    "description": [
+      "name16 has been practising professional spa therapy for 6 years and specialises in Hot Stone Massage, Russian Massage and Aromatherapy Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name16 for Hot Stone Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name16 is ₹3,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name16's availability."
+    ]
+  },
+  {
+    "name": "name17",
+    "age": 30,
+    "experienceYears": 4,
+    "role": "Balinese Massage Therapist",
+    "image": "/therapist/image17.webp",
+    "ratePerHour": 4500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 6300
+      },
+      {
+        "minutes": 120,
+        "price": 8100
+      }
+    ],
+    "expertise": [
+      "Balinese Massage",
+      "Full Body Massage",
+      "Couple Massage"
+    ],
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "shortDescription": "name17 is a certified Balinese Massage Therapist with 4+ years of experience in Balinese Massage and Full Body Massage.",
+    "description": [
+      "name17 has been practising professional spa therapy for 4 years and specialises in Balinese Massage, Full Body Massage and Couple Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name17 for Balinese Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name17 is ₹4,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name17's availability."
+    ]
+  },
+  {
+    "name": "name18",
+    "age": 33,
+    "experienceYears": 2,
+    "role": "Couple Massage Specialist",
+    "image": "/therapist/image18.webp",
+    "ratePerHour": 3000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 4200
+      },
+      {
+        "minutes": 120,
+        "price": 5400
+      }
+    ],
+    "expertise": [
+      "Couple Massage",
+      "Swedish Massage",
+      "Aromatherapy Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "shortDescription": "name18 is a certified Couple Massage Specialist with 2+ years of experience in Couple Massage and Swedish Massage.",
+    "description": [
+      "name18 has been practising professional spa therapy for 2 years and specialises in Couple Massage, Swedish Massage and Aromatherapy Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name18 for Couple Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name18 is ₹3,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name18's availability."
+    ]
+  },
+  {
+    "name": "name19",
+    "age": 25,
+    "experienceYears": 5,
+    "role": "Body Scrub & Spa Therapist",
+    "image": "/therapist/image19.webp",
+    "ratePerHour": 4000,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 5600
+      },
+      {
+        "minutes": 120,
+        "price": 7200
+      }
+    ],
+    "expertise": [
+      "Body Scrub",
+      "Steam Therapy",
+      "Full Body Massage"
+    ],
+    "languages": [
+      "English",
+      "Thai"
+    ],
+    "shortDescription": "name19 is a certified Body Scrub & Spa Therapist with 5+ years of experience in Body Scrub and Steam Therapy.",
+    "description": [
+      "name19 has been practising professional spa therapy for 5 years and specialises in Body Scrub, Steam Therapy and Full Body Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name19 for Body Scrub after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name19 is ₹4,000. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name19's availability."
+    ]
+  },
+  {
+    "name": "name20",
+    "age": 28,
+    "experienceYears": 7,
+    "role": "Head & Shoulder Massage Expert",
+    "image": "/therapist/image20.webp",
+    "ratePerHour": 2500,
+    "longerSessions": [
+      {
+        "minutes": 90,
+        "price": 3500
+      },
+      {
+        "minutes": 120,
+        "price": 4500
+      }
+    ],
+    "expertise": [
+      "Head & Shoulder Massage",
+      "Deep Tissue Massage",
+      "Thai Massage"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Bengali"
+    ],
+    "shortDescription": "name20 is a certified Head & Shoulder Massage Expert with 7+ years of experience in Head & Shoulder Massage and Deep Tissue Massage.",
+    "description": [
+      "name20 has been practising professional spa therapy for 7 years and specialises in Head & Shoulder Massage, Deep Tissue Massage and Thai Massage. Every session begins with a short consultation so the pressure, oils and focus areas suit what your body needs that day.",
+      "Guests book name20 for Head & Shoulder Massage after long flights, desk-heavy work weeks or simply to switch off. Sessions take place in a private, freshly sanitised room at The Russian Spa Center, ten minutes from IGI Airport, and can also be booked as a hotel or home visit.",
+      "A 60-minute session with name20 is ₹2,500. Longer sessions, couple bookings and late-night slots are available — message us on WhatsApp to check name20's availability."
+    ]
+  }
+]

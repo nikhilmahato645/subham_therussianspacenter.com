@@ -1,0 +1,414 @@
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 28px 0 clamp(56px, 7vw, 96px);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.pill {
+  margin-top: 28px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 58px);
+}
+
+.hero :global(.hero__lead) + :global(.hero__lead) {
+  margin-top: -4px;
+}
+
+.heroSide {
+  position: relative;
+}
+
+.heroPhoto {
+  aspect-ratio: 4 / 3.4;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.7);
+}
+
+.heroPhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  margin: -44px 18px 0;
+  position: relative;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--line);
+  box-shadow: var(--sh-lg);
+}
+
+.facts div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 16px 18px;
+  background: #fff;
+}
+
+.facts dt {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.facts dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Quick answer ---------- */
+
+.answerWrap {
+  margin-top: -36px;
+  position: relative;
+  z-index: 2;
+}
+
+.answer {
+  display: flex;
+  gap: 18px;
+  padding: 28px 32px;
+  border-radius: var(--r-lg);
+  background: #fff;
+  border: 1px solid var(--blue-100);
+  box-shadow: var(--sh-lg);
+  max-width: 980px;
+}
+
+.answer h2 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.answer p {
+  margin: 0;
+  font-size: 16.5px;
+  color: var(--ink);
+}
+
+.answerIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--grad-blue);
+  color: #fff;
+}
+
+/* ---------- Intro split ---------- */
+
+.split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.sideTitle {
+  font-size: 15px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 8px 0 18px;
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.highlight {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: #fff;
+}
+
+.highlight :global(.feature__icon) {
+  margin: 0;
+  flex: none;
+}
+
+.highlight h4 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.highlight p {
+  margin: 0;
+  font-size: 14.5px;
+}
+
+/* ---------- Body massage (dark) ---------- */
+
+.bodyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 64px);
+}
+
+.bodyText p {
+  font-size: 17px;
+}
+
+.bodyText a {
+  color: #a9c4ff;
+}
+
+.points {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.points li {
+  display: flex;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: var(--r);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line-dark);
+}
+
+.points h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.points p {
+  margin: 0;
+  font-size: 14.5px;
+}
+
+.check {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(48, 94, 255, 0.25);
+  color: #a9c4ff;
+}
+
+/* ---------- Russian spa ---------- */
+
+.russian {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.russianImg {
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+}
+
+.russianImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Nearby table + routes ---------- */
+
+.nearGrid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.table {
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: #fff;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1.1fr 0.6fr 1.6fr;
+  gap: 16px;
+  padding: 16px 22px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 14.5px;
+  align-items: center;
+}
+
+.rowHead {
+  border-top: 0;
+  background: var(--bg-soft);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.row strong {
+  color: var(--ink);
+}
+
+.time {
+  font-weight: 700;
+  color: var(--blue);
+  white-space: nowrap;
+}
+
+.routes {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.route {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: #fff;
+}
+
+.route :global(.feature__icon) {
+  margin-bottom: 12px;
+}
+
+.route h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.route p {
+  margin: 0;
+  font-size: 14.5px;
+}
+
+/* ---------- Guide ---------- */
+
+.guide {
+  max-width: 920px;
+}
+
+.standfirst {
+  font-size: clamp(18px, 2vw, 21px);
+  line-height: 1.55;
+  color: var(--ink);
+  margin-bottom: 36px;
+}
+
+.guideBody h3 {
+  font-size: 23px;
+  margin-top: 8px;
+}
+
+.guideBody p {
+  font-size: 17px;
+}
+
+.guideBody > div + div {
+  margin-top: 28px;
+}
+
+.takeaways {
+  margin-top: 36px;
+  padding: 28px 30px;
+  border-radius: var(--r-lg);
+  background: #fff;
+  border: 1px solid var(--blue-100);
+  border-left: 4px solid var(--blue);
+}
+
+.takeaways h3 {
+  font-size: 19px;
+}
+
+.takeaways ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.takeaways li {
+  display: flex;
+  gap: 10px;
+  color: var(--ink);
+}
+
+.takeaways svg {
+  flex: none;
+  margin-top: 5px;
+  color: var(--blue);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1024px) {
+  .heroGrid,
+  .split,
+  .bodyGrid,
+  .russian,
+  .nearGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroSide {
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 640px) {
+  .answer {
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .row {
+    grid-template-columns: 1fr auto;
+    padding: 14px 16px;
+  }
+
+  .row > span:nth-child(3) {
+    grid-column: 1 / -1;
+    margin-top: -8px;
+    color: var(--muted);
+  }
+
+  .rowHead > span:nth-child(3) {
+    display: none;
+  }
+
+  .facts {
+    margin: -32px 10px 0;
+  }
+
+  .facts dd {
+    font-size: 19px;
+  }
+}

@@ -1,0 +1,91 @@
+.story,
+.team {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.team {
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
+.storyImg,
+.teamImg {
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  aspect-ratio: 4 / 4.2;
+}
+
+.storyImg img,
+.teamImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team :global(.prose) {
+  margin-bottom: 24px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin: 0;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding-left: 20px;
+  border-left: 2px solid var(--blue);
+}
+
+.stats dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.6vw, 52px);
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.vision {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.visionCard {
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: var(--r-xl);
+  border: 1px solid var(--line);
+  background: linear-gradient(160deg, var(--bg-tint), #fff 60%);
+}
+
+.visionCard h2 {
+  font-size: clamp(24px, 2.8vw, 32px);
+}
+
+.visionCard p:last-child {
+  margin: 0;
+}
+
+.more {
+  margin: 32px 0 0;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .story,
+  .team,
+  .vision {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}

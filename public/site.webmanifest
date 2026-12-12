@@ -1,0 +1,16 @@
+{
+  "name": "The Russian Spa Center — Russian Spa & Body Massage, New Delhi",
+  "short_name": "The Russian Spa Center",
+  "description": "Day spa in Aerocity, New Delhi: full body massage, Russian massage, couple spa and hotel & home spa. Open 24 hours.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#080d29",
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
