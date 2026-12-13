@@ -289,6 +289,18 @@
   gap: 14px;
 }
 
+/* Routes on their own (no travel-time table): three across, one column on small screens. */
+.routesWide {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+  .routesWide {
+    grid-template-columns: 1fr;
+  }
+}
+
 .route {
   padding: 22px;
   border: 1px solid var(--line);
@@ -384,6 +396,36 @@
 }
 
 @media (max-width: 640px) {
+  /* Minimal first screen: title + a short lead, so the therapists start
+     inside the first view. The full text stays in the page for search. */
+  .hero {
+    padding: 4px 0 22px;
+  }
+
+  .hero .pill {
+    margin: 12px 0 12px;
+    font-size: 12px;
+  }
+
+  .hero .heroGrid h1 {
+    margin-bottom: 10px;
+    font-size: 27px;
+  }
+
+  .hero .heroGrid :global(.hero__lead) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .hero :global(.hero__lead) + :global(.hero__lead),
+  .heroSide {
+    display: none;
+  }
+
   .answer {
     flex-direction: column;
     padding: 22px;

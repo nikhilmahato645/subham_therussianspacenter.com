@@ -1,4 +1,4 @@
-import { Check, MessageCircle, Phone, Sparkles } from "lucide-react";
+import { Check, Sparkles } from "lucide-react";
 import Breadcrumb from "./Breadcrumb";
 import Img from "./Img";
 import Icon from "./Icon";
@@ -11,8 +11,9 @@ import Faq from "./Faq";
 import MapCard from "./MapCard";
 import CtaBand from "./CtaBand";
 import RichText from "./RichText";
+import Therapists from "../home/Therapists";
+import HotelOutlets from "../home/HotelOutlets";
 import { relatedAreas, type LocationContent } from "../lib/location";
-import { PHONE_DISPLAY, PHONE_E164, waLink } from "../lib/site";
 import s from "./Location.module.css";
 
 /**
@@ -21,7 +22,7 @@ import s from "./Location.module.css";
  * here → in-depth guide → reviews → FAQ → map → other areas.
  */
 export default function LocationPage({ c }: { c: LocationContent }) {
-  const wa = waLink(`Hi The Russian Spa Center, I'm in ${c.areaName} and would like to book a massage. Please share available slots.`);
+  const hasTimes = c.nearby.rows.length > 0;
 
   return (
     <>
@@ -42,14 +43,6 @@ export default function LocationPage({ c }: { c: LocationContent }) {
                 {p}
               </p>
             ))}
-            <div className="hero__actions">
-              <a href={wa} target="_blank" rel="noopener noreferrer" className="btn btn--primary btn--lg">
-                <MessageCircle size={18} aria-hidden="true" /> Book on WhatsApp
-              </a>
-              <a href={`tel:${PHONE_E164}`} className="btn btn--outline-light btn--lg">
-                <Phone size={18} aria-hidden="true" /> {PHONE_DISPLAY}
-              </a>
-            </div>
           </div>
 
           <div className={s.heroSide}>
@@ -67,6 +60,10 @@ export default function LocationPage({ c }: { c: LocationContent }) {
           </div>
         </div>
       </section>
+
+      {/* ================= THERAPISTS + HOTEL OUTLETS (same as home) ================= */}
+      <Therapists />
+      <HotelOutlets />
 
       {/* ================= QUICK ANSWER (AEO) ================= */}
       <section className={s.answerWrap} aria-labelledby="quick-answer">
@@ -189,7 +186,9 @@ export default function LocationPage({ c }: { c: LocationContent }) {
       <section className="section">
         <div className="container">
           <SectionHead eyebrow="Getting here" title={c.nearby.title} intro={c.nearby.intro} />
-          <div className={s.nearGrid}>
+          {/* Pages with no verified travel times pass `rows: []`: the table is dropped and the routes widen. */}
+          <div className={hasTimes ? s.nearGrid : undefined}>
+            {hasTimes && (
             <div className={s.table} role="table" aria-label={`Travel times from ${c.areaName}`}>
               <div className={`${s.row} ${s.rowHead}`} role="row">
                 <span role="columnheader">From</span>
@@ -208,7 +207,8 @@ export default function LocationPage({ c }: { c: LocationContent }) {
                 </div>
               ))}
             </div>
-            <div className={s.routes}>
+            )}
+            <div className={hasTimes ? s.routes : `${s.routes} ${s.routesWide}`}>
               {c.gettingHere.map((g) => (
                 <div key={g.title} className={s.route}>
                   <span className="feature__icon">

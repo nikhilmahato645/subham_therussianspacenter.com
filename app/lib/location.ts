@@ -64,6 +64,7 @@ export type LocationContent = {
   highlightsTitle: string;
   highlights: { icon: IconKey; title: string; desc: string }[];
 
+  /** `rows` may be empty when no travel time is verified: the table is then not rendered. Never guess a time. */
   nearby: { title: string; intro: string; rows: { place: string; time: string; note: string }[] };
 
   gettingHere: { icon: IconKey; title: string; desc: string }[];
@@ -119,6 +120,55 @@ export const AREA_INDEX: AreaLink[] = [
     meta: "20–25 min via NH-48",
     teaser: "Open when Gurugram closes — recovery massage for desk-bound and gym-trained bodies.",
     image: "body-massage-for-men",
+  },
+  {
+    path: "/spa-in-rohini/",
+    label: "Spa in Rohini",
+    meta: "Spa visits · home visits on request",
+    teaser: "Russian and full body massage for Rohini, with published prices and an honest answer on home visits.",
+    image: "spa-lounge-robe",
+  },
+  {
+    path: "/spa-in-noida/",
+    label: "Spa in Noida",
+    meta: "Near IGI Airport · home visits on request",
+    teaser: "For Noida: a 24-hour Delhi spa near IGI Airport, easy to pair with a flight.",
+    image: "hero-relaxing-spa-delhi",
+  },
+  {
+    path: "/spa-in-saket/",
+    label: "Spa in Saket",
+    meta: "South Delhi · couple massage",
+    teaser: "A first-timer's guide for Saket, plus couple massage in a private double room.",
+    image: "spa-lounge-friends",
+  },
+  {
+    path: "/spa-in-lajpat-nagar/",
+    label: "Spa in Lajpat Nagar",
+    meta: "Spa visits · home visits on request",
+    teaser: "What happens at a first professional massage, what it costs, and the first-visit offer.",
+    image: "banner-russian-massage-therapist",
+  },
+  {
+    path: "/spa-in-karol-bagh/",
+    label: "Spa in Karol Bagh",
+    meta: "Open 24 hours · no night surcharge",
+    teaser: "Deep tissue and Russian massage after a long working day, at the same rate at any hour.",
+    image: "choose-tired-legs",
+  },
+  {
+    path: "/spa-in-vasant-kunj/",
+    label: "Spa in Vasant Kunj",
+    meta: "Couple massage · private double room",
+    teaser: "Two therapists, one private room: planning a couple massage for an anniversary or a day off.",
+    image: "couple-massage-aerocity",
+  },
+  {
+    path: "/spa-in-rajouri-garden/",
+    label: "Spa in Rajouri Garden",
+    meta: "Spa visits · home visits on request",
+    teaser: "Russian and deep tissue massage for tight, tired muscles, with honest aftercare advice.",
+    image: "hot-stones-candles",
   },
 ];
 

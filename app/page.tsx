@@ -5,7 +5,9 @@ import { BUSINESS_ID, SITE_URL, WEBSITE_LD, faqLd, jsonLd, pageMetadata, webPage
 
 // Target searches: russian spa in mahipalpur · spa in mahipalpur · best russian spa in mahipalpur ·
 // russian spa in aerocity · body massage in mahipalpur · best body massage in mahipalpur
-const TITLE = "Best Russian Spa in Mahipalpur | Body Massage & Spa in Aerocity";
+// Not targeted here (owned by /spa-in-aerocity/, to avoid cannibalisation): spa in aerocity ·
+// body massage in aerocity · spa near delhi airport.
+const TITLE = "Best Russian Spa in Mahipalpur & Aerocity | Body Massage";
 const DESCRIPTION =
   "Best Russian spa in Mahipalpur & Aerocity: full body massage, Russian massage and couple spa in private rooms near IGI Airport. Certified therapists, open 24x7.";
 
@@ -23,9 +25,6 @@ export const metadata = pageMetadata({
     "russian spa in aerocity",
     "body massage in mahipalpur",
     "best body massage in mahipalpur",
-    "spa in aerocity",
-    "body massage in aerocity",
-    "spa near delhi airport",
   ],
 });
 

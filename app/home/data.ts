@@ -73,7 +73,7 @@ export const GUIDE = [
   {
     heading: "Spa in Mahipalpur and Aerocity: Delhi's spa district",
     paras: [
-      "Aerocity sits between IGI Airport and NH-48, so it serves two very different guests: travellers coming off long flights and Delhi residents who want a quieter, more upmarket spa than the city centre offers. Hotel spas here close by 9 or 10 PM. [The Russian Spa Center](/spa-in-aerocity/) stays open around the clock, which is why most of our bookings happen after dinner and long after midnight.",
+      "Aerocity sits between IGI Airport and NH-48, so it serves two very different guests: travellers coming off long flights and Delhi residents who want a quieter, more upmarket spa than the city centre offers. Hotel spas here close by 9 or 10 PM. [Our spa in Aerocity](/spa-in-aerocity/) stays open around the clock, which is why most of our bookings happen after dinner and long after midnight.",
       "For a spa in Mahipalpur, we are just across NH-48 — guests from Mahipalpur's hotels and guest houses come in for a body massage or Russian massage at any hour. We are also two metro stops from [Dwarka](/spa-in-dwarka/) on the Airport Express Line, and about twenty minutes from [Gurgaon](/spa-in-gurgaon/) up NH-48 — central enough that guests from across [Delhi](/spa-in-delhi/) make the trip.",
     ],
   },
@@ -254,7 +254,7 @@ export const TAB_PANELS: TabPanel[] = [
     title: "Russian spa in Mahipalpur & Aerocity",
     intro: "The classical Russian school of massage, plus heat and polish — the treatments that brought most of our regulars through the door.",
     links: [
-      { label: "Russian spa in Aerocity", href: "/spa-in-aerocity/" },
+      { label: "in Aerocity", href: "/spa-in-aerocity/" },
       { label: "in Delhi", href: "/spa-in-delhi/" },
       { label: "in Gurgaon", href: "/spa-in-gurgaon/" },
     ],

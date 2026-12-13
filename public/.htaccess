@@ -38,7 +38,8 @@ RewriteRule ^russian-spa-in-mahipalpur-3/?$ /contact/ [R=301,L]
 RewriteRule ^russian-spa-in-mahipalpur/?$ / [R=301,L]
 # The Mahipalpur page was merged into the home page, which now targets "spa in Mahipalpur".
 RewriteRule ^spa-in-mahipalpur/?$ / [R=301,L]
-RewriteRule ^best-russian-spa-aerocity/?$ /spa-in-aerocity/ [R=301,L]
+# "Russian spa in Aerocity" is targeted by the home page, so its old URLs go there.
+RewriteRule ^best-russian-spa-aerocity/?$ / [R=301,L]
 RewriteRule ^outlets-spa-in-aerocity-delh-mahipalpur/?$ /spa-in-aerocity/ [R=301,L]
 RewriteRule ^outlets/?$ /spa-in-aerocity/ [R=301,L]
 RewriteRule ^russian-spa-in-delhi-spa-in-aerocity-delhi/?$ /spa-in-delhi/ [R=301,L]
@@ -46,7 +47,7 @@ RewriteRule ^russian-spa-in-gurgaon-spa-in-aerocity/?$ /spa-in-gurgaon/ [R=301,L
 RewriteRule ^spa-in-gurugram/?$ /spa-in-gurgaon/ [R=301,L]
 RewriteRule ^(pricings-spa-in-aerocity|pricings|pricing)/?$ /#pricing [NE,R=301,L]
 RewriteRule ^(luxury-spa-in-aerocity-delhi-spa-in-aerocity-delhi|services)/?$ /#services [NE,R=301,L]
-RewriteRule ^spa-in-aerocity-best-luxury-spa-in-aerocity/?$ / [R=301,L]
+RewriteRule ^spa-in-aerocity-best-luxury-spa-in-aerocity/?$ /spa-in-aerocity/ [R=301,L]
 
 # /spa-in-aerocity/ was the blog index on the old site; its pagination goes home
 RewriteRule ^spa-in-aerocity/page/[0-9]+/?$ /spa-in-aerocity/ [R=301,L]
@@ -62,7 +63,7 @@ RewriteRule ^which-massage-is-best-for-you-at-a-spa-in-aerocity/?$ / [R=301,L]
 # Old neighbourhood pages. West Delhi -> Dwarka; every other area -> Delhi.
 RewriteRule ^russian-spa-in-(janakpuri|vikaspuri|uttam-nagar|dwarka[a-z0-9-]*|palam|najafgarh)/?$ /spa-in-dwarka/ [R=301,L]
 RewriteRule ^russian-spa-in-(gurugram|gurgaon)[a-z0-9-]*/?$ /spa-in-gurgaon/ [R=301,L]
-RewriteRule ^russian-spa-in-aerocity[a-z0-9-]*/?$ /spa-in-aerocity/ [R=301,L]
+RewriteRule ^russian-spa-in-aerocity[a-z0-9-]*/?$ / [R=301,L]
 RewriteRule ^russian-spa-in-[a-z0-9-]+/?$ /spa-in-delhi/ [R=301,L]
 
 # WordPress archives and feeds

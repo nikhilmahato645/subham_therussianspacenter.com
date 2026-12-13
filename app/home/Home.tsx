@@ -20,7 +20,7 @@ import Chooser from "./Chooser";
 import HeroCarousel from "./HeroCarousel";
 import JumpSelect from "./JumpSelect";
 import Therapists from "./Therapists";
-import { HOTELS } from "./hotels";
+import HotelOutlets from "./HotelOutlets";
 import { GALLERY } from "./media";
 import {
   BANNERS,
@@ -67,7 +67,7 @@ export default function Home() {
           className="rise"
         />
         <h1 className={`${s.heroTitle} rise`}>
-          <span>Best Russian Spa in Mahipalpur</span> &amp; Body Massage in Aerocity
+          <span>Best Russian Spa in Mahipalpur</span> &amp; Aerocity
         </h1>
         <HeroCarousel photos={HERO_PHOTOS} />
         <p className={`${s.heroTags} rise rise-2`}>
@@ -121,39 +121,7 @@ export default function Home() {
       <Therapists />
 
       {/* ================= HOTEL OUTLETS ================= */}
-      <section className={s.hotels} aria-labelledby="hotels-title">
-        <div className="container">
-          <div className="shead shead--center">
-            <p className="eyebrow">Luxury treatment with 5-star outlets</p>
-            <h2 id="hotels-title" className="shead__title">
-              Our <span className="hl">hotel outlets</span>
-            </h2>
-          </div>
-          <ul className={s.hotelGrid}>
-            {HOTELS.map((h) => (
-              <li key={h.name} className={s.hotelCard}>
-                <div className={s.hotelBody}>
-                  <h3>{h.name}</h3>
-                  <p className={s.hotelArea}>{h.area}</p>
-                  <p>{h.text}</p>
-                  <a
-                    className="btn btn--white btn--sm"
-                    href={waLink(`Hi The Russian Spa Center, I'd like to book a Russian spa session at ${h.name}.`)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Book now at ${h.name}`}
-                  >
-                    Book now <ArrowRight size={15} aria-hidden="true" />
-                  </a>
-                </div>
-                <div className={s.hotelImg}>
-                  <img src={h.image} alt={h.alt} width={900} height={600} loading="lazy" decoding="async" />
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      <HotelOutlets />
 
       {/* ================= DARK BANNER CAROUSEL ================= */}
       <section className={s.bannerSection} aria-label="Highlights">
@@ -430,7 +398,7 @@ export default function Home() {
                   Spa &amp; body massage across <span className="hl">Delhi NCR</span>
                 </>
               }
-              intro="One spa in Aerocity, plus hotel and home visits. Find the page for your area — with travel times, nearby landmarks and local FAQs."
+              intro="One spa near IGI Airport, plus hotel and home visits. Find the page for your area — with travel times, nearby landmarks and local FAQs."
             />
           </div>
           <div>
