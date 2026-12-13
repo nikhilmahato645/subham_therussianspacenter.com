@@ -9,7 +9,7 @@ export default function AreaGrid({ areas }: { areas: AreaLink[] }) {
       {areas.map((a) => (
         <Link key={a.path} href={a.path} className="area">
           <div className="area__img">
-            <Img name={a.image} alt={`${a.label} — The Russian Spa Center`} sizes="(max-width: 640px) 100vw, 33vw" />
+            <Img name={a.image} alt="" sizes="(max-width: 640px) 100vw, 33vw" />
           </div>
           <div className="area__body">
             <span className="area__meta">{a.meta}</span>

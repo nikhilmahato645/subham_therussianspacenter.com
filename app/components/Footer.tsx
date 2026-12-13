@@ -18,7 +18,6 @@ import {
 const COMPANY = [
   { href: "/", label: "Home" },
   { href: "/about/", label: "About us" },
-  { href: "/therapists/", label: "Our therapists" },
   { href: "/contact/", label: "Contact & booking" },
   { href: "/#pricing", label: "Price list" },
   { href: "/#faq", label: "FAQs" },

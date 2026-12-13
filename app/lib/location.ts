@@ -4,7 +4,7 @@ import { BUSINESS_ID, SITE_URL, breadcrumbLd, faqLd, plain, webPageLd, type Faq 
 
 /**
  * Everything one location page says. The page component is a shell; every
- * word comes from here, so five pages sharing one layout still ship five
+ * word comes from here, so pages sharing one layout still ship
  * different texts. Near-duplicate location pages compete with each other
  * (keyword cannibalisation) instead of ranking — keep each file's copy unique.
  *
@@ -87,7 +87,7 @@ export type LocationContent = {
 export type AreaLink = { path: string; label: string; meta: string; teaser: string; image: string };
 
 /**
- * Every location page. Each page links to every other one, so the five form
+ * Every location page. Each page links to every other one, so they form
  * a complete mesh and none is more than one click from any other. A new
  * location page must be added here or it will be orphaned.
  */
@@ -119,6 +119,20 @@ export const AREA_INDEX: AreaLink[] = [
     meta: "20–25 min via NH-48",
     teaser: "Open when Gurugram closes — recovery massage for desk-bound and gym-trained bodies.",
     image: "body-massage-for-men",
+  },
+  {
+    path: "/spa-in-vasant-kunj/",
+    label: "Spa in Vasant Kunj",
+    meta: "12–15 min via Mahipalpur",
+    teaser: "A short drive past Mahipalpur to private rooms — for a late evening or a weekend morning.",
+    image: "spa-stones-vasant-kunj",
+  },
+  {
+    path: "/spa-in-uttam-nagar/",
+    label: "Spa in Uttam Nagar",
+    meta: "Blue Line + Airport Express",
+    teaser: "One metro change from West Delhi, a cab late at night, or a home visit on request.",
+    image: "foot-massage-uttam-nagar",
   },
 ];
 

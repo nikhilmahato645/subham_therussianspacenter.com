@@ -95,7 +95,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div className={s.storyImg}>
-            <Img name="spa-lounge-friends" alt="Guests relaxing in robes at The Russian Spa Center" sizes="(max-width: 1024px) 100vw, 520px" />
+            <Img name="spa-lounge-friends" alt="Handmade soaps, a rolled towel and a woven basket on a bamboo mat" sizes="(max-width: 1024px) 100vw, 520px" />
           </div>
         </div>
       </section>
@@ -137,7 +137,7 @@ export default function AboutPage() {
       <section className="section">
         <div className={`container ${s.team}`}>
           <div className={s.teamImg}>
-            <Img name="neck-massage-therapist" alt="Certified therapist at The Russian Spa Center" sizes="(max-width: 1024px) 100vw, 520px" />
+            <Img name="neck-massage-therapist" alt="Therapist massaging a guest's hand" sizes="(max-width: 1024px) 100vw, 520px" />
           </div>
           <div>
             <SectionHead align="left" eyebrow="Our therapists" title="Dedicated experts for your relaxation" />

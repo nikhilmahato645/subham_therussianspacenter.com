@@ -1,14 +1,19 @@
 /**
- * Every photo on the site (except therapist photos, which live in
- * /public/therapist/) is one numbered file: /public/images/image1.webp …
- * /public/images/image50.webp.
+ * Every photo on the site is one numbered file: /public/images/image1.webp …
+ * /public/images/image51.webp. All are CC0 (public domain) stock photos —
+ * source, creator and original page for each are listed in IMAGE-CREDITS.md.
  *
  * TO CHANGE A PHOTO: overwrite /public/images/imageN.webp with your own photo,
- * keeping the same file name. Nothing in the code needs to change.
+ * keeping the same file name, then update its alt text (it describes what the
+ * photo shows) and its row in IMAGE-CREDITS.md.
  *
  * The list below says which number is used where, and the shape that fits
  * best. Code refers to photos by these readable keys, never by number, so
  * moving a photo to a different slot is a one-line change here.
+ *
+ * Location pages also reuse home-page photos for their "Russian spa"
+ * section: 1 Aerocity, 2 Dwarka, 3 Uttam Nagar, 5 Delhi, 14 Vasant Kunj,
+ * 18 Gurgaon. Change those alts in each location data.ts file.
  */
 
 const SLOTS = [
@@ -58,10 +63,10 @@ const SLOTS = [
 
   // ---- Treatment / service cards (home + location pages) — 3:2 landscape ----
   "full-body-massage-relaxation", // 33  Full Body Massage
-  "back-massage-mahipalpur", // 34  Russian Massage (also: Mahipalpur page)
+  "back-massage-mahipalpur", // 34  Russian Massage
   "swedish-massage-shoulders", // 35  Swedish Massage
-  "deep-tissue-massage-aerocity", // 36  Deep Tissue Massage (also: Delhi, Mahipalpur pages)
-  "thai-stretching-massage", // 37  Thai Massage (also: Gurgaon page)
+  "deep-tissue-massage-aerocity", // 36  Deep Tissue Massage
+  "thai-stretching-massage", // 37  Thai Massage
   "aromatherapy-massage", // 38  Aromatherapy Massage
   "hot-stone-back-massage", // 39  Hot Stone Therapy
   "oil-massage-shoulders", // 40  Balinese Massage
@@ -71,16 +76,17 @@ const SLOTS = [
   "jacuzzi-hydrotherapy", // 44  Steam, Sauna & Jacuzzi
 
   // ---- Location pages + location cards — 3:2 landscape ----
-  "luxury-spa-suite-aerocity", // 45  Spa in Aerocity (also: Google business image)
-  "body-massage-for-men", // 46  Gurgaon / Aerocity pages
-  "thai-massage-delhi", // 47  Spa in Dwarka
+  "luxury-spa-suite-aerocity", // 45  Spa in Aerocity hero + area card; home double-room panel
+  "body-massage-for-men", // 46  Spa in Gurgaon hero + area card
+  "thai-massage-delhi", // 47  Spa in Dwarka hero + area card
 
   // ---- About page — 3:2 landscape ----
   "spa-lounge-friends", // 48
   "neck-massage-therapist", // 49  (also: Dwarka page)
 
-  // ---- Spare ----
-  "spare-50", // 50  not used yet
+  // ---- More location pages + location cards — 3:2 landscape ----
+  "spa-stones-vasant-kunj", // 50  Spa in Vasant Kunj hero + area card
+  "foot-massage-uttam-nagar", // 51  Spa in Uttam Nagar hero + area card
 ] as const;
 
 export type ImageKey = (typeof SLOTS)[number];

@@ -59,11 +59,18 @@ RewriteRule ^russian-spa-massage-in-delhi-experience-ultimate-relaxation/?$ /spa
 RewriteRule ^first-time-at-a-spa-spa-in-aerocity/?$ /spa-in-aerocity/ [R=301,L]
 RewriteRule ^which-massage-is-best-for-you-at-a-spa-in-aerocity/?$ / [R=301,L]
 
-# Old neighbourhood pages. West Delhi -> Dwarka; every other area -> Delhi.
-RewriteRule ^russian-spa-in-(janakpuri|vikaspuri|uttam-nagar|dwarka[a-z0-9-]*|palam|najafgarh)/?$ /spa-in-dwarka/ [R=301,L]
+# Old neighbourhood pages -> the matching area page; other West Delhi -> Dwarka;
+# every other area -> Delhi.
+RewriteRule ^russian-spa-in-uttam-nagar[a-z0-9-]*/?$ /spa-in-uttam-nagar/ [R=301,L]
+RewriteRule ^russian-spa-in-vasant-kunj[a-z0-9-]*/?$ /spa-in-vasant-kunj/ [R=301,L]
+RewriteRule ^russian-spa-in-(janakpuri|vikaspuri|dwarka[a-z0-9-]*|palam|najafgarh)/?$ /spa-in-dwarka/ [R=301,L]
 RewriteRule ^russian-spa-in-(gurugram|gurgaon)[a-z0-9-]*/?$ /spa-in-gurgaon/ [R=301,L]
 RewriteRule ^russian-spa-in-aerocity[a-z0-9-]*/?$ /spa-in-aerocity/ [R=301,L]
 RewriteRule ^russian-spa-in-[a-z0-9-]+/?$ /spa-in-delhi/ [R=301,L]
+
+# Therapist profiles were removed from the site for good: 410 Gone tells search
+# engines to drop the URLs (and the old photo files) instead of retrying them.
+RewriteRule ^therapists?(/.*)?$ - [G,L]
 
 # WordPress archives and feeds
 RewriteRule ^(category|tag|author)/.*$ / [R=301,L]

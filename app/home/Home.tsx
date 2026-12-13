@@ -19,7 +19,6 @@ import CardScroller from "./CardScroller";
 import Chooser from "./Chooser";
 import HeroCarousel from "./HeroCarousel";
 import JumpSelect from "./JumpSelect";
-import Therapists from "./Therapists";
 import { HOTELS } from "./hotels";
 import { GALLERY } from "./media";
 import {
@@ -116,9 +115,6 @@ export default function Home() {
           </ul>
         </div>
       </section>
-
-      {/* ================= THERAPISTS ================= */}
-      <Therapists />
 
       {/* ================= HOTEL OUTLETS ================= */}
       <section className={s.hotels} aria-labelledby="hotels-title">
@@ -318,7 +314,7 @@ export default function Home() {
       <section className="section">
         <div className={`container ${s.howGrid}`}>
           <div className={s.howImg}>
-            <Img name="spa-treatment-room-delhi" alt="Private treatment room at The Russian Spa Center, New Delhi" sizes="(max-width: 1024px) 100vw, 520px" />
+            <Img name="spa-treatment-room-delhi" alt="Massage bed draped with a towel, frangipani flowers and a candle" sizes="(max-width: 1024px) 100vw, 520px" />
             <div className={s.howFloat}>
               <span className="dot" />
               <div>
@@ -411,10 +407,10 @@ export default function Home() {
             </Link>
           </div>
           <div className={s.aboutImgs}>
-            <Img name="spa-lounge-robe" alt="Relaxation lounge at The Russian Spa Center" sizes="(max-width: 1024px) 50vw, 300px" />
-            <Img name="hot-stones-candles" alt="Hot stones and candles prepared for a spa ritual" sizes="(max-width: 1024px) 50vw, 300px" />
-            <Img name="spa-candle-relaxation" alt="Candles and towels in a calm spa room in Aerocity" sizes="(max-width: 1024px) 50vw, 300px" />
-            <Img name="couple-massage-aerocity" alt="Couple massage room at The Russian Spa Center" sizes="(max-width: 1024px) 50vw, 300px" />
+            <Img name="spa-lounge-robe" alt="White bathrobe hanging by a window with a sprig of lavender" sizes="(max-width: 1024px) 50vw, 300px" />
+            <Img name="hot-stones-candles" alt="Hot stones, rolled towels, orchids and tealights laid out for a spa ritual" sizes="(max-width: 1024px) 50vw, 300px" />
+            <Img name="spa-candle-relaxation" alt="Cupped hands holding an orchid petal above spa stones" sizes="(max-width: 1024px) 50vw, 300px" />
+            <Img name="couple-massage-aerocity" alt="Two rolled towels between lit candles, set for a couple's spa session" sizes="(max-width: 1024px) 50vw, 300px" />
           </div>
         </div>
       </section>

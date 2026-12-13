@@ -18,47 +18,47 @@ const p = (file: string, alt: string, w: number, h: number): HomePhoto => ({
 
 /* Hero slider — 4:3, 1000 × 750 */
 export const HERO = {
-  russian: p("hero-russian-spa-aerocity.webp", "Woman relaxing during a Russian back massage at a Russian spa in Mahipalpur, New Delhi", 600, 450),
-  body: p("hero-body-massage-aerocity.webp", "Therapist giving a relaxing body massage in Mahipalpur", 600, 450),
-  relax: p("hero-relaxing-spa-delhi.webp", "Smiling guest enjoying a full body oil massage at a Russian spa in Aerocity", 600, 450),
+  russian: p("hero-russian-spa-aerocity.webp", "Therapist kneading a relaxed guest's shoulders during a Russian massage in Mahipalpur", 600, 450),
+  body: p("hero-body-massage-aerocity.webp", "Thumb pressure along the neck and shoulder blade during a body massage", 600, 450),
+  relax: p("hero-relaxing-spa-delhi.webp", "Guest resting on a massage table with soft candlelight behind her", 600, 450),
 };
 
 /* Dark banner carousel — 4:3, 900 × 675 */
 export const BANNER = {
-  hotel: p("banner-hotel-home-spa.webp", "Certified therapist giving a back massage in a warm, private room — hotel and home spa in Delhi NCR", 900, 675),
-  russian: p("banner-russian-massage-therapist.webp", "Russian massage therapist working on a guest's neck and shoulders in Aerocity", 900, 675),
-  night: p("banner-late-night-spa.webp", "Guest resting on a massage table with candles — late-night spa near Delhi Airport", 900, 675),
+  hotel: p("banner-hotel-home-spa.webp", "Rolled white towels and massage oil bottles ready for a hotel or home spa visit", 900, 675),
+  russian: p("banner-russian-massage-therapist.webp", "Therapist's hands working along a guest's back during a massage", 900, 675),
+  night: p("banner-late-night-spa.webp", "Lit candles, orange towels, orchids and pebbles set out for an evening spa session", 900, 675),
 };
 
 /* Treatment cards — 4:3, 800 × 600 */
 export const CARD = {
-  aromatherapy: p("card-aromatherapy-massage.webp", "Aromatherapy face and head massage with essential oils and rose petals", 800, 600),
-  head: p("card-head-massage.webp", "Head and face massage for stress relief at a spa in Aerocity", 800, 600),
-  hotStone: p("card-hot-stone-therapy.webp", "Heated basalt stones placed along the spine during hot stone therapy", 800, 600),
-  scrub: p("card-body-scrub.webp", "Body polish cream applied to the back during a body scrub treatment", 800, 600),
-  hotelRoom: p("card-hotel-room-spa.webp", "Therapist giving an in-room massage — hotel spa service in Aerocity", 800, 600),
-  lateNight: p("card-late-night-massage.webp", "Candle-lit late-night massage by a professional therapist", 800, 600),
+  aromatherapy: p("card-aromatherapy-massage.webp", "Small glass bottle of essential oil beside dried lavender", 800, 600),
+  head: p("card-head-massage.webp", "Therapist's hands massaging a guest's temples and forehead", 800, 600),
+  hotStone: p("card-hot-stone-therapy.webp", "Three heated basalt stones resting along a guest's spine", 800, 600),
+  scrub: p("card-body-scrub.webp", "Open tub of sugar body scrub", 800, 600),
+  hotelRoom: p("card-hotel-room-spa.webp", "Massage bed with a towel folded into a swan and candles in the background", 800, 600),
+  lateNight: p("card-late-night-massage.webp", "Rows of lit tealight candles in the dark", 800, 600),
 };
 
 /* "Which massage is right for you?" chooser — 4:3, 800 × 600 */
 export const CHOOSE = {
-  stress: p("choose-stress-relief.webp", "Calming face and scalp massage for stress relief", 800, 600),
-  back: p("choose-back-pain.webp", "Deep tissue back massage for back and shoulder pain", 800, 600),
-  flight: p("choose-after-flight.webp", "Guest relaxing during a full body massage after a long flight", 800, 600),
-  legs: p("choose-tired-legs.webp", "Foot and leg massage for tired legs", 800, 600),
-  glow: p("choose-skin-glow.webp", "Guest in a spa robe during a skin-care treatment for glowing skin", 800, 600),
-  muscles: p("choose-sore-muscles.webp", "Hot stone massage for sore muscles after the gym", 800, 600),
+  stress: p("choose-stress-relief.webp", "Smooth black stones engraved with the words relax, body and soul", 800, 600),
+  back: p("choose-back-pain.webp", "Therapist's hands pressing into a guest's upper back and shoulders", 800, 600),
+  flight: p("choose-after-flight.webp", "Black spa stones, a white orchid and a bowl of scrub on a grey surface", 800, 600),
+  legs: p("choose-tired-legs.webp", "Therapist massaging the sole of a guest's foot", 800, 600),
+  glow: p("choose-skin-glow.webp", "Woman in a towel turban and bathrobe applying face cream", 800, 600),
+  muscles: p("choose-sore-muscles.webp", "Therapist placing a heated stone on a guest's back", 800, 600),
 };
 
 /* Staggered gallery strip — 3:4, 600 × 800. `mood` is the big overlay word, `book` what to book for it. */
 export const GALLERY: (HomePhoto & { mood: string; book: string; href: string })[] = [
-  { ...p("gallery-relaxing-massage.webp", "Guest smiling during a relaxing massage", 600, 800), mood: "Unwind", book: "Full body massage", href: "#body-massage" },
-  { ...p("gallery-spa-facial-towel.webp", "Head massage with a soft towel wrap", 600, 800), mood: "Clear your head", book: "Head, neck & shoulder", href: "#body-massage" },
-  { ...p("gallery-candle-massage.webp", "Therapist giving a candle-lit back massage", 600, 800), mood: "Recharge", book: "Russian massage", href: "#russian-spa" },
-  { ...p("gallery-face-mask-relax.webp", "Guest relaxing in a towel at the spa", 600, 800), mood: "Pamper yourself", book: "A full spa visit", href: "#couple-spa" },
-  { ...p("gallery-aromatherapy-oils.webp", "Lavender, candles and essential oils for aromatherapy", 600, 800), mood: "Breathe", book: "Aromatherapy massage", href: "#body-massage" },
-  { ...p("gallery-face-massage.webp", "Relaxing face and neck massage by a spa therapist", 600, 800), mood: "Let go", book: "Swedish massage", href: "#body-massage" },
-  { ...p("gallery-towel-wrap.webp", "Guest in a towel wrap after a spa treatment", 600, 800), mood: "Feel fresh", book: "Steam & wellness", href: "#russian-spa" },
-  { ...p("gallery-head-massage.webp", "Scalp and temple massage with a towel wrap", 600, 800), mood: "Switch off", book: "Head massage", href: "#body-massage" },
-  { ...p("gallery-face-mask-profile.webp", "Guest enjoying quiet me-time at the spa", 600, 800), mood: "Me-time", book: "Any hour, 24×7", href: "#hotel-home-spa" },
+  { ...p("gallery-relaxing-massage.webp", "Guest resting face-down on a massage table with her eyes closed", 600, 800), mood: "Unwind", book: "Full body massage", href: "#body-massage" },
+  { ...p("gallery-spa-facial-towel.webp", "Smiling woman in a white bathrobe with her hair wrapped in a towel", 600, 800), mood: "Clear your head", book: "Head, neck & shoulder", href: "#body-massage" },
+  { ...p("gallery-candle-massage.webp", "Lit wooden candle holders, an orchid and pebbles beside an orange towel", 600, 800), mood: "Recharge", book: "Russian massage", href: "#russian-spa" },
+  { ...p("gallery-face-mask-relax.webp", "Woman in a bathrobe and towel turban with face cream on her cheek", 600, 800), mood: "Pamper yourself", book: "A full spa visit", href: "#couple-spa" },
+  { ...p("gallery-aromatherapy-oils.webp", "Essential oil bottles behind white carnations", 600, 800), mood: "Breathe", book: "Aromatherapy massage", href: "#body-massage" },
+  { ...p("gallery-face-massage.webp", "Open hand holding an orchid flower above black spa stones", 600, 800), mood: "Let go", book: "Swedish massage", href: "#body-massage" },
+  { ...p("gallery-towel-wrap.webp", "Rolled white towels with a red hibiscus flower and stacked stones", 600, 800), mood: "Feel fresh", book: "Steam & wellness", href: "#russian-spa" },
+  { ...p("gallery-head-massage.webp", "Therapist's hands massaging a guest's temples during a head massage", 600, 800), mood: "Switch off", book: "Head massage", href: "#body-massage" },
+  { ...p("gallery-face-mask-profile.webp", "Serum dropper held close to a woman's cheek", 600, 800), mood: "Me-time", book: "Any hour, 24×7", href: "#hotel-home-spa" },
 ];

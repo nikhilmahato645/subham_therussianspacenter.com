@@ -1,4 +1,3 @@
-import { imagePath } from "./images";
 import type { Metadata } from "next";
 
 /**
@@ -38,6 +37,9 @@ export const ADDRESS = {
 } as const;
 
 export const ADDRESS_ONE_LINE = `${ADDRESS.street}, ${ADDRESS.locality}, ${ADDRESS.region} ${ADDRESS.postalCode}`;
+
+/** Short form for running copy: "Block-Asset No. 6, Aerocity". */
+export const ADDRESS_SHORT = ADDRESS.street.replace(", Northern Access Road", "");
 
 export const HOURS_LABEL = "Open 24 hours · 7 days a week";
 
@@ -178,7 +180,7 @@ export const LOCAL_BUSINESS_LD = {
   description:
     "The Russian Spa Center is a day spa near IGI Airport, New Delhi offering full body massage, Russian massage, Swedish, deep tissue, Thai, aromatherapy, hot stone and couple massage, with hotel and home spa service. Open 24 hours.",
   url: `${SITE_URL}/`,
-  image: [OG_IMAGE.url, `${SITE_URL}${imagePath("luxury-spa-suite-aerocity")}`],
+  image: [OG_IMAGE.url],
   logo: `${SITE_URL}/icon-512.png`,
   telephone: PHONE_E164,
   email: EMAIL,

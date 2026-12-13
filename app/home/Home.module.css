@@ -1221,7 +1221,7 @@
   }
 }
 
-/* Phones: compact hero so the first therapist photo peeks into the first screen */
+/* Phones: compact hero */
 @media (max-width: 640px) {
   .hero {
     padding: 12px 0 18px;
@@ -1308,66 +1308,6 @@
 
   .stats div {
     padding: 18px 12px 0;
-  }
-}
-
-/* ---------- Therapists: one below the other ---------- */
-
-.therapists {
-  padding: clamp(48px, 7vw, 96px) 0;
-}
-
-.thHead {
-  margin-bottom: clamp(24px, 4vw, 40px);
-  text-align: center;
-}
-
-.thHead h2 {
-  margin: 8px 0 0;
-  font-size: clamp(28px, 3.8vw, 46px);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-
-.thList {
-  display: flex;
-  flex-direction: column;
-  gap: 36px;
-  max-width: 440px;
-  margin: 0 auto;
-}
-
-.thAll {
-  margin: 32px 0 0;
-  text-align: center;
-}
-
-.thAll :global(.btn) {
-  gap: 8px;
-}
-
-/* Phones: tight heading so the first photo shows on the first screen */
-@media (max-width: 640px) {
-  .therapists {
-    padding-top: 22px;
-  }
-
-  .thHead {
-    margin-bottom: 14px;
-  }
-
-  .thHead :global(.eyebrow) {
-    display: none;
-  }
-
-  .thHead h2 {
-    margin: 0;
-    font-size: 24px;
-  }
-
-  .thList {
-    gap: 28px;
   }
 }
 

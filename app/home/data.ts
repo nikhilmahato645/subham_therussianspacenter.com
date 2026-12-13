@@ -282,7 +282,7 @@ export const TAB_PANELS: TabPanel[] = [
         tag: "Every session",
         text: "Single and double rooms with fresh linen, soft light and a shower. Ask to see the room first.",
         meta: "Included with every booking",
-        photo: own("luxury-spa-suite-aerocity", "Private double treatment room at The Russian Spa Center"),
+        photo: own("luxury-spa-suite-aerocity", "Folded orange towel with an orchid and smooth pebbles"),
         ask: "Hi The Russian Spa Center, can I see your rooms and book a session?",
       },
     ],
@@ -304,7 +304,7 @@ export const TAB_PANELS: TabPanel[] = [
         tag: "At home",
         text: "A full spa session in your own living room, with everything the therapist needs brought along.",
         meta: SERVICES["hotel-home"].duration,
-        photo: own("home-spa-service", "Spa therapist giving a massage at home in Delhi"),
+        photo: own("home-spa-service", "Folded white towels stacked on a low spa bench"),
         ask: "Hi The Russian Spa Center, I'd like to book a home spa visit.",
       },
       {
@@ -377,6 +377,6 @@ export const CHOOSER: ChooserItem[] = [
     feel: "I'm coming with my partner",
     pick: "couple",
     why: "Two therapists, one private double room, side-by-side sessions — and each of you chooses your own style and pressure.",
-    photo: own("couple-massage-aerocity", "Couple massage in a private double room at The Russian Spa Center"),
+    photo: own("couple-massage-aerocity", "Two rolled towels between lit candles, set for a couple's spa session"),
   },
 ];
